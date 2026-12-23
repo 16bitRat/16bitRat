@@ -23,7 +23,7 @@ I'm a developer from Chile at the start of the road. Video games have been a big
   <tr>
     <td width="33%" valign="top">
       <h3 align="center">Apps</h3>
-      <p><b>Archivement</b>, a personal archive for video game achievements. My first big project, coming soon.</p>
+      <p><b>Archivement</b>, a personal archive for video game achievements. My first big project.</p>
       <p align="center"><a href="https://github.com/16bitRat/Archivement"><b>Take a look →</b></a></p>
     </td>
     <td width="33%" valign="top">
@@ -33,7 +33,7 @@ I'm a developer from Chile at the start of the road. Video games have been a big
     </td>
     <td width="33%" valign="top">
       <h3 align="center">Pixel art</h3>
-      <p>I draw in pixel art and post it on Instagram.</p>
+      <p>I draw mostly in pixel art and post it on Instagram.</p>
       <p align="center"><a href="https://www.instagram.com/16bit.rat"><b>See my drawings →</b></a></p>
     </td>
   </tr>

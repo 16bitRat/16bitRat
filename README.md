@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm 16bitRat! </h1>
 
 <p align="center">
-  <b>I like to play games, some of my favorite genres are JRPG and Metroidvania. I also like programming. One day I want to make my own videogame.</b>
+  <b>I like to play video games, especially JRPG and Metroidvanias. I also like programming. One day I want to make my own video game.</b>
 </p>
 
 <p align="center">
@@ -9,14 +9,16 @@
   <a href="https://www.nexusmods.com/profile/16BitRAT"><img src="https://img.shields.io/badge/Nexus_Mods-16BitRAT-D98F40?style=for-the-badge" alt="16BitRAT on Nexus Mods"></a>
 </p>
 
-I'm a developer from Chile at the start of the road. Video games and anime have been a big part of my life for a long time, and my projects are usually related to my hobbies, you can probably tell by now that my favorite animal is 🐀.
+I'm a developer from Chile with not a lot of free time, but I try to make the most of it. Video games and anime have been a big part of my life for a long time and my projects are usually related to my hobbies. 
+
+You can probably tell by now what my favorite animal is 🐀.
 
 I'm also a beginner pixel artist!
 
 <p align="center">
-  <img src="art-1.png" alt="Pixel art portrait of a rat mage, by 16bitRat" width="31%">
-  <img src="art-3.gif" alt="Animated pixel art witch, by 16bitRat" width="31%">
-  <img src="art-2.png" alt="Pixel art of a turn-based boss battle, by 16bitRat" width="31%">
+  <img src="art-1.png" alt="Pixel art portrait of a rat mage, by 16bitRat" height="250">
+  <img src="art-3.gif" alt="Animated pixel art witch, by 16bitRat" height="250">
+  <img src="art-2.png" alt="Pixel art of a turn-based boss battle, by 16bitRat" height="250">
 </p>
 
 ---
@@ -33,7 +35,7 @@ I'm also a beginner pixel artist!
     </td>
     <td width="33%" valign="top">
       <h3 align="center">Pixel art</h3>
-      <p>I draw mostly in pixel art and post it on Instagram.</p>
+      <p>I post my drawings on Instagram.</p>
     </td>
   </tr>
   <tr>
@@ -45,7 +47,7 @@ I'm also a beginner pixel artist!
 
 ---
 
-## 🎒 Toolbox
+## Toolbox
 
 <p>
   <img src="https://skillicons.dev/icons?i=cs,ts,react,rust,tauri,sqlite,vite,git" alt="C#, TypeScript, React, Rust, Tauri, SQLite, Vite, Git">
